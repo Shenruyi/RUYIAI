@@ -1,0 +1,31 @@
+# 豆包语音TTS项目依赖
+
+# HTTP请求库
+requests>=2.28.0
+
+# WebSocket客户端库
+websockets>=11.0.0
+
+# 异步HTTP客户端库
+aiohttp>=3.8.0
+
+# 环境变量管理
+python-dotenv>=1.0.0
+
+# 音频播放库
+pygame>=2.1.0
+
+# 路径处理（Python 3.4+内置，但为了兼容性列出）
+pathlib2>=2.3.0; python_version<'3.4'
+
+# 可选：音频处理库（如需要额外的音频处理功能）
+# pydub>=0.25.1
+# librosa>=0.9.0
+
+# 可选：命令行参数解析（Python内置argparse已足够）
+# click>=8.0.0
+
+# 开发依赖（可选）
+# pytest>=7.0.0
+# black>=22.0.0
+# flake8>=4.0.0
